@@ -1,0 +1,13 @@
+{
+  "appName": "FIFRA25b Local",
+  "version": "1.0.0",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "US EPA 40 CFR 152.25(f)(1) Table 1 (45 active rows / 43 unique names)",
+    "US EPA 40 CFR 152.25(f)(2) Table 2 (288 inert rows / 286 unique names) + 40 CFR 180.950(a)-(c)",
+    "40 CFR 152.25(f)(3) & 40 CFR 156.10(a)(5) labeling and prohibited claims"
+  ],
+  "stateRegistrationDisclosure": "Federal FIFRA Section 25(b) exemption under 40 CFR 152.25(f) does NOT exempt a product from state pesticide laws. Approximately 40 U.S. states still require state Department of Agriculture registration, label review, and/or efficacy data before legal sale or distribution. Client-side preflight & vector prepress only — not legal advice."
+}

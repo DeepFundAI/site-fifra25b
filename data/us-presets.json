@@ -1,0 +1,342 @@
+{
+  "presets": [
+    {
+      "id": "yard-mosquito",
+      "label": "Botanical Yard & Patio Mosquito Repellent",
+      "badge": "Outdoor Spray · Combined Other %",
+      "state": {
+        "productName": "Botanical Yard & Patio Mosquito Repellent",
+        "subtitle": "Ready-to-Use Essential Oil Formula for Patios, Decks & Outdoor Seating",
+        "netContents": "16 FL OZ (473 mL)",
+        "useSite": "non_food",
+        "templateId": "letter-4up",
+        "inertMode": "combined",
+        "combinedOtherPct": "95.00",
+        "includeEpaExemptionStatement": true,
+        "actives": [
+          {
+            "name": "Peppermint oil",
+            "pct": "2.50"
+          },
+          {
+            "name": "Lemongrass oil",
+            "pct": "1.50"
+          },
+          {
+            "name": "Geraniol",
+            "pct": "1.00"
+          }
+        ],
+        "inerts": [
+          {
+            "name": "Water",
+            "pct": ""
+          },
+          {
+            "name": "Glycerin",
+            "pct": ""
+          },
+          {
+            "name": "Polyglyceryl oleate",
+            "pct": ""
+          },
+          {
+            "name": "Potassium sorbate",
+            "pct": ""
+          }
+        ],
+        "targetPests": "Repels mosquitoes, gnats, and biting flies in outdoor yard and patio areas.",
+        "directions": "Shake well before each use. Hold bottle 12 inches from patio perimeters, turf edges, and outdoor cushions. Spray lightly until damp. Reapply every 2 hours or after rain.",
+        "precautionary": "KEEP OUT OF REACH OF CHILDREN. Causes moderate eye irritation. Avoid contact with eyes or clothing. Wash hands thoroughly with soap and water after handling.",
+        "storageDisposal": "Store upright in a cool, dry place away from heat or open flame. Rinse empty bottle and recycle where facilities exist, or place in household trash.",
+        "marketingClaims": "Plant-derived botanical oils. Fresh peppermint and lemongrass scent.",
+        "companyRole": "producer",
+        "companyName": "Meadowbrook Botanical Formulations LLC",
+        "streetAddress": "412 Cedar Creek Pkwy, Suite 210",
+        "city": "Austin",
+        "stateCode": "TX",
+        "zipCode": "78745",
+        "phone": "(512) 555-0148"
+      }
+    },
+    {
+      "id": "cedar-flea-tick",
+      "label": "Cedarwood Flea & Tick Pet Collar Spray",
+      "badge": "Pet Care · Itemized Inert %",
+      "state": {
+        "productName": "Cedarwood Flea & Tick Pet Collar Spray",
+        "subtitle": "Botanical Oil Spray for Dog Collars & Pet Bedding",
+        "netContents": "8 FL OZ (236 mL)",
+        "useSite": "non_food",
+        "templateId": "letter-4up",
+        "inertMode": "itemized",
+        "combinedOtherPct": "94.00",
+        "includeEpaExemptionStatement": true,
+        "actives": [
+          {
+            "name": "Cedarwood oil",
+            "pct": "4.00"
+          },
+          {
+            "name": "Cinnamon oil",
+            "pct": "0.50"
+          },
+          {
+            "name": "Sodium lauryl sulfate",
+            "pct": "1.50"
+          }
+        ],
+        "inerts": [
+          {
+            "name": "Water",
+            "pct": "89.50"
+          },
+          {
+            "name": "Glycerin",
+            "pct": "4.00"
+          },
+          {
+            "name": "Citric acid",
+            "pct": "0.50"
+          }
+        ],
+        "targetPests": "Kills and repels fleas and nuisance ticks on contact on pet bedding and dog collars.",
+        "directions": "Shake well. Remove collar before treating. Lightly mist fabric collar and pet bedding until slightly damp. Allow to dry completely before placing collar back on dog. Do not apply to cats or kittens.",
+        "precautionary": "KEEP OUT OF REACH OF CHILDREN. Avoid contact with eyes and mucous membranes. Discontinue use if skin irritation occurs.",
+        "storageDisposal": "Store at room temperature out of direct sunlight. Recycle empty container or discard in trash.",
+        "marketingClaims": "Cedarwood oil formulation for household pet bedding and collars.",
+        "companyRole": "distributed_by",
+        "companyName": "Northstar Hearth & Pet Supply Inc.",
+        "streetAddress": "1840 Timberline Ave",
+        "city": "Portland",
+        "stateCode": "OR",
+        "zipCode": "97214-2209",
+        "phone": "(503) 555-0192"
+      }
+    },
+    {
+      "id": "kitchen-ant-spray",
+      "label": "Kitchen Ant & Crawling Insect Contact Spray",
+      "badge": "Indoor Nuisance · 4 Actives",
+      "state": {
+        "productName": "Kitchen Ant & Crawling Insect Contact Spray",
+        "subtitle": "Indoor Surface Contact Spray for Baseboards & Entry Points",
+        "netContents": "16 FL OZ (473 mL)",
+        "useSite": "non_food",
+        "templateId": "letter-4up",
+        "inertMode": "combined",
+        "combinedOtherPct": "95.00",
+        "includeEpaExemptionStatement": true,
+        "actives": [
+          {
+            "name": "Clove oil",
+            "pct": "1.50"
+          },
+          {
+            "name": "Rosemary oil",
+            "pct": "1.50"
+          },
+          {
+            "name": "Thyme oil",
+            "pct": "0.75"
+          },
+          {
+            "name": "2-Phenylethyl propionate",
+            "pct": "1.25"
+          }
+        ],
+        "inerts": [
+          {
+            "name": "Water",
+            "pct": ""
+          },
+          {
+            "name": "Soap",
+            "pct": ""
+          },
+          {
+            "name": "Isopropyl alcohol",
+            "pct": ""
+          }
+        ],
+        "targetPests": "Kills ants, spiders, silverfish, and crawling nuisance insects on contact.",
+        "directions": "Shake gently before spraying. Apply directly to visible insects and along baseboards, cracks, and entryways. Wipe excess moisture from sealed countertops after 5 minutes.",
+        "precautionary": "KEEP OUT OF REACH OF CHILDREN. Combustible mixture; keep away from stove flames and pilot lights. Avoid eye contact.",
+        "storageDisposal": "Store tightly closed in a cool cabinet. Dispose of empty container in regular recycling or trash.",
+        "marketingClaims": "Fast contact knockdown using clove, rosemary, and thyme oils.",
+        "companyRole": "packed_for",
+        "companyName": "Clearwater Home Goods Co.",
+        "streetAddress": "705 Harbor View Blvd",
+        "city": "Milwaukee",
+        "stateCode": "WI",
+        "zipCode": "53202",
+        "phone": "(414) 555-0174"
+      }
+    },
+    {
+      "id": "garden-aphid-mist",
+      "label": "Garden Aphid & Spider Mite Foliage Mist",
+      "badge": "Food-Use Flag ON · Chitosan (2023)",
+      "state": {
+        "productName": "Garden Aphid & Spider Mite Foliage Mist",
+        "subtitle": "Botanical Foliar Spray for Ornamental & Vegetable Gardens",
+        "netContents": "32 FL OZ (946 mL)",
+        "useSite": "food_use",
+        "templateId": "thermal-4x6",
+        "inertMode": "combined",
+        "combinedOtherPct": "96.00",
+        "includeEpaExemptionStatement": true,
+        "actives": [
+          {
+            "name": "Soybean oil",
+            "pct": "3.00"
+          },
+          {
+            "name": "Garlic oil",
+            "pct": "0.50"
+          },
+          {
+            "name": "Chitosan",
+            "pct": "0.50"
+          }
+        ],
+        "inerts": [
+          {
+            "name": "Water",
+            "pct": ""
+          },
+          {
+            "name": "Potassium oleate",
+            "pct": ""
+          },
+          {
+            "name": "Citric acid",
+            "pct": ""
+          }
+        ],
+        "targetPests": "Controls aphids, spider mites, whiteflies, and mealybugs on contact.",
+        "directions": "Shake well before and during application. Spray upper and lower leaf surfaces thoroughly in early morning or evening when temperatures are below 85 F. Wash harvested produce with water before eating.",
+        "precautionary": "KEEP OUT OF REACH OF CHILDREN. May cause mild eye irritation. Avoid spraying directly on blooming flowers when pollinators are active.",
+        "storageDisposal": "Store in original container in a frost-free shed. Triple rinse empty bottle before recycling.",
+        "marketingClaims": "Includes EPA Table 1 Chitosan and food-grade soybean oil.",
+        "companyRole": "producer",
+        "companyName": "Valley Crest Horticultural Works LLC",
+        "streetAddress": "2290 Orchard Lane",
+        "city": "Fresno",
+        "stateCode": "CA",
+        "zipCode": "93706",
+        "phone": "(559) 555-0136"
+      }
+    },
+    {
+      "id": "deer-rabbit-granules",
+      "label": "Outdoor Perimeter Deer & Rabbit Granules",
+      "badge": "Granular · 55% Actives",
+      "state": {
+        "productName": "Outdoor Perimeter Deer & Rabbit Granules",
+        "subtitle": "Scent-Barrier Granules for Flower Beds & Shrub Borders",
+        "netContents": "2.5 LB (1.13 kg)",
+        "useSite": "non_food",
+        "templateId": "avery-5164",
+        "inertMode": "combined",
+        "combinedOtherPct": "45.00",
+        "includeEpaExemptionStatement": true,
+        "actives": [
+          {
+            "name": "Putrescent whole egg solids",
+            "pct": "35.00"
+          },
+          {
+            "name": "Garlic",
+            "pct": "15.00"
+          },
+          {
+            "name": "White pepper",
+            "pct": "5.00"
+          }
+        ],
+        "inerts": [
+          {
+            "name": "Corn cobs",
+            "pct": ""
+          },
+          {
+            "name": "Bentonite",
+            "pct": ""
+          },
+          {
+            "name": "Mineral oil",
+            "pct": ""
+          }
+        ],
+        "targetPests": "Repels browsing deer and rabbits from ornamental shrubs and garden perimeters.",
+        "directions": "Sprinkle a 12-inch continuous band around flower beds and non-edible shrubs at 1 lb per 400 sq ft. Reapply every 30 days or after heavy rain.",
+        "precautionary": "KEEP OUT OF REACH OF CHILDREN. Avoid breathing dust and contact with eyes. Wash hands after application.",
+        "storageDisposal": "Keep shaker lid tightly closed in a dry garage. Place empty shaker in household trash.",
+        "marketingClaims": "Weather-resistant corn cob granule carrier.",
+        "companyRole": "sold_by",
+        "companyName": "Redwood Trail Garden Supply LLC",
+        "streetAddress": "950 Pine Ridge Rd",
+        "city": "Asheville",
+        "stateCode": "NC",
+        "zipCode": "28801",
+        "phone": "(828) 555-0163"
+      }
+    },
+    {
+      "id": "weed-burndown",
+      "label": "Concentrated Botanical Weed & Grass Burn-Down",
+      "badge": "Herbicide · Citric + Clove",
+      "state": {
+        "productName": "Concentrated Botanical Weed & Grass Burn-Down",
+        "subtitle": "Non-Selective Contact Herbicide for Driveways & Cracks",
+        "netContents": "32 FL OZ (946 mL)",
+        "useSite": "non_food",
+        "templateId": "letter-4up",
+        "inertMode": "combined",
+        "combinedOtherPct": "76.00",
+        "includeEpaExemptionStatement": true,
+        "actives": [
+          {
+            "name": "Citric acid",
+            "pct": "12.00"
+          },
+          {
+            "name": "Clove oil",
+            "pct": "4.00"
+          },
+          {
+            "name": "Sodium chloride",
+            "pct": "8.00"
+          }
+        ],
+        "inerts": [
+          {
+            "name": "Water",
+            "pct": ""
+          },
+          {
+            "name": "Vinegar",
+            "pct": ""
+          },
+          {
+            "name": "Xanthan gum",
+            "pct": ""
+          }
+        ],
+        "targetPests": "Kills broadleaf weeds, crabgrass, and moss in paver cracks and gravel paths on contact.",
+        "directions": "Apply undiluted on sunny days above 65 F. Spray unwanted foliage to wet; avoid drift onto desired turf or ornamentals. Visible wilting occurs within hours.",
+        "precautionary": "KEEP OUT OF REACH OF CHILDREN. CAUTION: Causes eye irritation. Wear protective eyewear and gloves during application.",
+        "storageDisposal": "Store upright in original container away from freezing temperatures. Rinse and recycle empty jug.",
+        "marketingClaims": "Fast contact burndown for walkways and stone borders.",
+        "companyRole": "producer",
+        "companyName": "Prairie Edge Lawn & Path Co.",
+        "streetAddress": "1120 Stonebridge Way",
+        "city": "Des Moines",
+        "stateCode": "IA",
+        "zipCode": "50309",
+        "phone": "(515) 555-0181"
+      }
+    }
+  ]
+}

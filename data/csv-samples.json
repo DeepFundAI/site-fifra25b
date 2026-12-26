@@ -1,0 +1,23 @@
+{
+  "samples": [
+    {
+      "id": "clean-botanical-line",
+      "name": "Pack 1: Clean 4-SKU Botanical Line (5164 / 4-Up / 4x6 Ready)",
+      "recommendedTemplate": "letter-4up",
+      "csv": "product_name,net_contents,use_site,actives,inerts,other_pct,target_pests,directions,precautionary,storage_disposal\n\"Botanical Patio Mosquito Spray\",\"16 FL OZ (473 mL)\",\"non_food\",\"Peppermint oil:2.50;Lemongrass oil:1.50;Geraniol:1.00\",\"Water;Glycerin;Polyglyceryl oleate;Potassium sorbate\",\"95.00\",\"Repels mosquitoes and gnats outdoors.\",\"Shake well. Spray patio edges lightly every 2 hours.\",\"KEEP OUT OF REACH OF CHILDREN. Avoid eye contact.\",\"Store cool and dry. Recycle empty bottle.\"\n\"Cedarwood Pet Bedding Spray\",\"8 FL OZ (236 mL)\",\"non_food\",\"Cedarwood oil:4.00;Cinnamon oil:0.50;Sodium lauryl sulfate:1.50\",\"Water;Glycerin;Citric acid\",\"94.00\",\"Kills and repels fleas on pet bedding.\",\"Mist bedding lightly and let dry completely.\",\"KEEP OUT OF REACH OF CHILDREN. Avoid eye contact.\",\"Store at room temperature. Recycle container.\"\n\"Kitchen Ant Contact Spray\",\"16 FL OZ (473 mL)\",\"non_food\",\"Clove oil:1.50;Rosemary oil:1.50;2-Phenylethyl propionate:1.25;Thyme oil:0.75\",\"Water;Soap;Isopropyl alcohol\",\"95.00\",\"Kills ants and spiders on contact.\",\"Spray baseboards and visible insects directly.\",\"KEEP OUT OF REACH OF CHILDREN. Keep away from flame.\",\"Store tightly closed. Recycle empty bottle.\"\n\"Garden Aphid Foliage Mist\",\"32 FL OZ (946 mL)\",\"food_use\",\"Soybean oil:3.00;Garlic oil:0.50;Chitosan:0.50\",\"Water;Potassium oleate;Citric acid\",\"96.00\",\"Controls aphids and spider mites on contact.\",\"Spray leaves early morning. Wash produce before eating.\",\"KEEP OUT OF REACH OF CHILDREN. Mild eye irritant.\",\"Store frost-free. Rinse before recycling.\""
+    },
+    {
+      "id": "compact-5163-pack",
+      "name": "Pack 2: Compact 3-SKU Avery 5163 (4\"x2\" 10-Up Ready)",
+      "recommendedTemplate": "avery-5163",
+      "includeEpaExemptionStatement": false,
+      "csv": "product_name,net_contents,use_site,actives,inerts,other_pct,target_pests,directions,precautionary,storage_disposal\n\"Mini Mint Patio Mist\",\"2 FL OZ (59 mL)\",\"non_food\",\"Peppermint oil:3.00;Geraniol:1.00\",\"Water;Glycerin\",\"96.00\",\"Repels mosquitoes and gnats.\",\"Shake well. Mist patio area.\",\"KEEP OUT OF REACH OF CHILDREN.\",\"Store cool. Recycle.\"\n\"Travel Cedar Collar Mist\",\"2 FL OZ (59 mL)\",\"non_food\",\"Cedarwood oil:4.00\",\"Water;Soap\",\"96.00\",\"Repels fleas on dog collars.\",\"Mist collar; dry before use.\",\"KEEP OUT OF REACH OF CHILDREN.\",\"Store dry. Recycle.\"\n\"Spot Clove Ant Spray\",\"4 FL OZ (118 mL)\",\"non_food\",\"Clove oil:2.00;Thyme oil:1.00\",\"Water;Isopropyl alcohol\",\"97.00\",\"Kills ants on contact.\",\"Spray insects directly.\",\"KEEP OUT OF REACH OF CHILDREN.\",\"Keep closed. Recycle.\""
+    },
+    {
+      "id": "adversarial-trap-pack",
+      "name": "Pack 3: Adversarial Compliance Audit (Intentional Traps & Math Errors)",
+      "recommendedTemplate": "letter-4up",
+      "csv": "product_name,net_contents,use_site,actives,inerts,other_pct,target_pests,directions,precautionary,storage_disposal\n\"Neem & Fragrance Trap Spray\",\"16 FL OZ (473 mL)\",\"non_food\",\"Neem oil:2.00;Peppermint oil:1.00\",\"Water;Fragrance;Polysorbate 20\",\"97.00\",\"Repels mosquitoes outdoors.\",\"Spray lightly.\",\"KEEP OUT OF REACH OF CHILDREN.\",\"Store cool.\"\n\"Math Drift 99.99% Formula\",\"16 FL OZ (473 mL)\",\"non_food\",\"Peppermint oil:2.50;Lemongrass oil:1.50\",\"Water;Glycerin\",\"95.99\",\"Repels gnats outdoors.\",\"Spray patio area.\",\"KEEP OUT OF REACH OF CHILDREN.\",\"Store cool.\"\n\"Prohibited Claims Trap\",\"16 FL OZ (473 mL)\",\"non_food\",\"Cedarwood oil:3.00\",\"Water;Glycerin\",\"97.00\",\"Kills Lyme disease ticks and bed bugs; pet-safe and EPA approved.\",\"Spray indoors.\",\"Non-toxic formula.\",\"Store cool.\""
+    }
+  ]
+}

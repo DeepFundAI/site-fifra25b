@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV FIFRA 25(b) Labels for Avery 5163, 5164 & 4x6 Thermal</title>
+  <meta name="description" content="Audit and print up to 100 US EPA 40 CFR 152.25(f) SKUs offline into Avery 5163, Avery 5164, US Letter 4-Up, or 4x6 thermal vector PDFs.">
+  <link rel="canonical" href="https://fifra25b.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV FIFRA 25(b) Labels for Avery 5163, 5164 & 4x6 Thermal">
+  <meta property="og:description" content="Audit and print up to 100 US EPA 40 CFR 152.25(f) SKUs offline into Avery 5163, Avery 5164, US Letter 4-Up, or 4x6 thermal vector PDFs.">
+  <meta property="og:url" content="https://fifra25b.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://fifra25b.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV FIFRA 25(b) Labels for Avery 5163, 5164 & 4x6 Thermal">
+  <meta name="twitter:description" content="Audit and print up to 100 US EPA 40 CFR 152.25(f) SKUs offline into Avery 5163, Avery 5164, US Letter 4-Up, or 4x6 thermal vector PDFs.">
+  <meta name="twitter:image" content="https://fifra25b.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/fifra25b.css?v=1.0.0">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FIFRA25b Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.0","url":"https://fifra25b.deepfundai.com/batch-csv/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Audit and print up to 100 US EPA 40 CFR 152.25(f) SKUs offline into Avery 5163, Avery 5164, US Letter 4-Up, or 4x6 thermal vector PDFs."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="../">
+        <span class="brand-mark">25(b)</span>
+        <span>
+          <span class="brand-title">FIFRA25b Local</span>
+          <span class="brand-sub">US EPA 40 CFR 152.25(f) Whitelist &amp; Vector Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill" href="../">25(b) Workbench</a>
+        <a class="nav-pill active" href="../batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="../fifra-25b-guide/">40 CFR 152.25(f) Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="state-strip" role="note">Mandatory State Registration Disclosure: Federal FIFRA Section 25(b) exemption under 40 CFR 152.25(f) does NOT exempt a product from state pesticide laws. Approximately 40 U.S. states still require state Department of Agriculture registration, label review, and/or efficacy data before legal sale or distribution. Client-side preflight & vector prepress only — not legal advice.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>Batch CSV FIFRA 25(b) Label Studio (Up to 100 SKUs Free Offline)</h1>
+        <p>Audit every SKU against Table 1/Table 2/180.950, exact 100.00% w/w conservation, and 156.10(a)(5) claims before generating Avery 5163, Avery 5164, US Letter 4-Up, or 4"x6" Thermal vector PDFs.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge ok">100 Rows Free Offline</span>
+        <span class="badge neutral">Zero Micro-Font Fake Fits</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <span>1. Shared Producer / Distributor Header (Applies Across CSV Rows Without Clearing Queue)</span>
+      </div>
+      <div class="form-grid">
+        <label class="field">Qualifying Role
+          <select id="bCompanyRole">
+            <option value="producer">Producer (Unqualified)</option>
+            <option value="distributed_by">Distributed by</option>
+            <option value="packed_for">Packed for</option>
+            <option value="sold_by">Sold by</option>
+          </select>
+        </label>
+        <label class="field">Company Name
+          <input id="bCompanyName" type="text" value="Meadowbrook Botanical Formulations LLC">
+        </label>
+        <label class="field span-full">Physical Street Address (No PO Box-only)
+          <input id="bStreetAddress" type="text" value="412 Cedar Creek Pkwy, Suite 210">
+        </label>
+        <label class="field">City
+          <input id="bCity" type="text" value="Austin">
+        </label>
+        <div class="form-grid-3">
+          <label class="field">State
+            <input id="bStateCode" type="text" value="TX">
+          </label>
+          <label class="field">ZIP / ZIP+4
+            <input id="bZipCode" type="text" value="78745">
+          </label>
+          <label class="field">Telephone
+            <input id="bPhone" type="text" value="(512) 555-0148">
+          </label>
+        </div>
+      </div>
+      <div class="check-row">
+        <label class="check-label">
+          <input type="checkbox" id="bIncludeEpa" checked>
+          Include factual EPA model non-registration disclosure on all labels
+        </label>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <span>2. Select US Sheet / Thermal Template &amp; Load Sample Pack</span>
+        <button type="button" class="btn btn-sm" id="btnDownloadCsvTemplate">Download Sample CSV</button>
+      </div>
+      <div class="sub-label">Target Print Template (Statutory &gt;=6.0 pt Floor)</div>
+      <div class="chip-group" id="batchTemplateChips"></div>
+      <div class="sub-label mt-10">Load Built-In Sample Pack</div>
+      <div class="chip-group" id="samplePackChips"></div>
+      <div class="mt-10">
+        <textarea id="csvInput" class="csv-box" spellcheck="false" aria-label="Batch CSV Input"></textarea>
+      </div>
+      <div class="check-row">
+        <button type="button" class="btn btn-primary" id="btnParseCsv">Parse &amp; Audit CSV</button>
+        <label class="btn file-btn">Upload .CSV File
+          <input type="file" id="csvFileUpload" accept=".csv,text/csv">
+        </label>
+        <button type="button" class="btn btn-dark" id="btnExportBatchPdf" disabled>Export Batch Vector PDF</button>
+      </div>
+      <div class="status-line mt-8" id="batchStatus">Ready.</div>
+      <div class="muted-txt mt-8" id="batchDownloadHint"></div>
+    </section>
+
+    <div class="grid-main">
+      <section class="card">
+        <div class="card-title"><span>3. Per-SKU Compliance &amp; Fit Audit Table</span></div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr><th>Row</th><th>Product</th><th>Sum</th><th>Status</th><th>Audit Details</th><th>Action</th></tr>
+            </thead>
+            <tbody id="batchTbody"></tbody>
+          </table>
+        </div>
+      </section>
+      <section class="card sticky-col">
+        <div class="card-title"><span>Row Vector Preview</span></div>
+        <div class="svg-stage" id="batchPreviewStage">
+          <div class="muted-txt">Click "Preview" on any ready row to inspect exact 1:1 vector layout.</div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Federal FIFRA Section 25(b) exemption under 40 CFR 152.25(f) does NOT exempt a product from state pesticide laws. Approximately 40 U.S. states still require state Department of Agriculture registration, label review, and/or efficacy data before legal sale or distribution. Client-side preflight & vector prepress only — not legal advice.</div>
+    <div>FIFRA25b Local v1.0.0 · 100% Client-Side · 45 Table 1 Actives · 288 Table 2 + 180.950 Inerts · Zero Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs?v=1.0.0"></script>
+</body>
+</html>

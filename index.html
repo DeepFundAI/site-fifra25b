@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>FIFRA25b Local | US EPA 40 CFR 152.25(f) Label & Whitelist Tool</title>
+  <meta name="description" content="Free 100% offline US EPA FIFRA 25(b) compliance checker and vector label maker with 45 Table 1 actives, 288 Table 2 + 180.950 inerts, and US Letter PDF proofs.">
+  <link rel="canonical" href="https://fifra25b.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="FIFRA25b Local | US EPA 40 CFR 152.25(f) Label & Whitelist Tool">
+  <meta property="og:description" content="Free 100% offline US EPA FIFRA 25(b) compliance checker and vector label maker with 45 Table 1 actives, 288 Table 2 + 180.950 inerts, and US Letter PDF proofs.">
+  <meta property="og:url" content="https://fifra25b.deepfundai.com/">
+  <meta property="og:image" content="https://fifra25b.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="FIFRA25b Local | US EPA 40 CFR 152.25(f) Label & Whitelist Tool">
+  <meta name="twitter:description" content="Free 100% offline US EPA FIFRA 25(b) compliance checker and vector label maker with 45 Table 1 actives, 288 Table 2 + 180.950 inerts, and US Letter PDF proofs.">
+  <meta name="twitter:image" content="https://fifra25b.deepfundai.com/og-cover.jpg">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="stylesheet" href="./css/fifra25b.css?v=1.0.0">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"FIFRA25b Local","applicationCategory":"BusinessApplication","operatingSystem":"Web","softwareVersion":"1.0.0","url":"https://fifra25b.deepfundai.com/","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free 100% offline US EPA FIFRA 25(b) compliance checker and vector label maker with 45 Table 1 actives, 288 Table 2 + 180.950 inerts, and US Letter PDF proofs."}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-wrap" href="./">
+        <span class="brand-mark">25(b)</span>
+        <span>
+          <span class="brand-title">FIFRA25b Local</span>
+          <span class="brand-sub">US EPA 40 CFR 152.25(f) Whitelist &amp; Vector Prepress</span>
+        </span>
+      </a>
+      <nav class="nav-pills" aria-label="Primary Navigation">
+        <a class="nav-pill active" href="./">25(b) Workbench</a>
+        <a class="nav-pill" href="./batch-csv/">Batch CSV Studio</a>
+        <a class="nav-pill" href="./fifra-25b-guide/">40 CFR 152.25(f) Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="state-strip" role="note">Mandatory State Registration Disclosure: Federal FIFRA Section 25(b) exemption under 40 CFR 152.25(f) does NOT exempt a product from state pesticide laws. Approximately 40 U.S. states still require state Department of Agriculture registration, label review, and/or efficacy data before legal sale or distribution. Client-side preflight & vector prepress only — not legal advice.</div>
+
+    <section class="hero-banner">
+      <div>
+        <h1>US EPA FIFRA Section 25(b) Compliance &amp; Label Workbench</h1>
+        <p>Verify 40 CFR 152.25(f) Table 1/Table 2 &amp; 180.950 ingredients, enforce exact 100.00% w/w conservation, block 156.10(a)(5) claims, and export 1:1 US Letter &amp; 4"x6" vector PDFs offline.</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge ok">100% Offline · CSP Locked</span>
+        <span class="badge neutral">45 Table 1 + 288 Table 2</span>
+        <span class="badge neutral">Floor &gt;= 6.0 pt</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-title">
+        <span>1. Load Compliant 25(b) Preset Formula</span>
+        <span class="muted-txt">6 realistic botanical &amp; minimum-risk formulas</span>
+      </div>
+      <div class="chip-group" id="presetChips"></div>
+    </section>
+
+    <div class="grid-main">
+      <div>
+        <section class="card">
+          <div class="card-title"><span>2. Product Identity &amp; Use Site</span></div>
+          <div class="form-grid">
+            <label class="field span-full">Product Name (40 CFR 156.10(a)(5)(vi) checked)
+              <input id="fProductName" type="text" autocomplete="off">
+            </label>
+            <label class="field span-full">Subtitle / Front Descriptor (optional)
+              <input id="fSubtitle" type="text" autocomplete="off">
+            </label>
+            <label class="field">Net Contents
+              <input id="fNetContents" type="text" autocomplete="off" placeholder="16 FL OZ (473 mL)">
+            </label>
+            <label class="field">Use Site Scope
+              <select id="fUseSite">
+                <option value="non_food">Non-Food Use (Yard, Home, Pet, Ornamental)</option>
+                <option value="food_use">Food / Feed Crop Use (Check 40 CFR Part 180)</option>
+              </select>
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-title">
+            <span>3. Exact 100.00% w/w Ingredient Statement</span>
+            <span class="badge ok" id="conservationBadge">Active 0.00% + Other 0.00% = 0.00%</span>
+          </div>
+          <div class="sub-label">Active Ingredients — 40 CFR 152.25(f)(1) Table 1 Exact Label Display Names</div>
+          <div class="row-editor" id="activesList"></div>
+          <div class="mt-8">
+            <button type="button" class="btn btn-sm" id="btnAddActive">+ Add Active Ingredient</button>
+          </div>
+
+          <div class="sub-label mt-10">Other (Inert) Ingredients — 40 CFR 152.25(f)(2) Table 2 &amp; 40 CFR 180.950(a)-(c)</div>
+          <div class="form-grid">
+            <label class="field">Inert Disclosure Mode
+              <select id="fInertMode">
+                <option value="combined">Combined Other % + Full Whitelisted Inert Names</option>
+                <option value="itemized">Itemized Inert % w/w (Sum = Other %)</option>
+              </select>
+            </label>
+            <label class="field" id="combinedOtherWrap">Combined Other Ingredients (% w/w)
+              <input id="fCombinedOtherPct" type="text" inputmode="decimal" autocomplete="off" placeholder="95.00">
+            </label>
+          </div>
+          <div class="row-editor mt-8" id="inertsList"></div>
+          <div class="mt-8">
+            <button type="button" class="btn btn-sm" id="btnAddInert">+ Add Inert Ingredient</button>
+          </div>
+          <datalist id="table1Datalist"></datalist>
+          <datalist id="table2Datalist"></datalist>
+        </section>
+
+        <section class="card">
+          <div class="card-title"><span>4. Claims, Directions &amp; Precautions (156.10(a)(5) Scanned)</span></div>
+          <div class="form-grid">
+            <label class="field span-full">Target Pests (No disease vectors, bacteria, viruses, or bed bugs)
+              <textarea id="fTargetPests" rows="2"></textarea>
+            </label>
+            <label class="field span-full">Directions for Use
+              <textarea id="fDirections" rows="3"></textarea>
+            </label>
+            <label class="field span-full">Precautionary Statements
+              <textarea id="fPrecautionary" rows="2"></textarea>
+            </label>
+            <label class="field span-full">Storage &amp; Disposal
+              <textarea id="fStorageDisposal" rows="2"></textarea>
+            </label>
+            <label class="field span-full">Optional Front-Panel Notes / Claims
+              <input id="fMarketingClaims" type="text" autocomplete="off">
+            </label>
+          </div>
+          <div class="check-row">
+            <label class="check-label">
+              <input type="checkbox" id="fIncludeEpaStatement" checked>
+              Include factual EPA model non-registration disclosure (allowed under 40 CFR 156.10(a)(5)(v))
+            </label>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-title"><span>5. Producer / Distributor Contact — 40 CFR 152.25(f)(3)(iii)</span></div>
+          <div class="form-grid">
+            <label class="field">Qualifying Role
+              <select id="fCompanyRole">
+                <option value="producer">Producer (Unqualified Name)</option>
+                <option value="distributed_by">Distributed by</option>
+                <option value="packed_for">Packed for</option>
+                <option value="sold_by">Sold by</option>
+              </select>
+            </label>
+            <label class="field">Company Name
+              <input id="fCompanyName" type="text" autocomplete="off">
+            </label>
+            <label class="field span-full">Physical Street Address (No PO Box-only)
+              <input id="fStreetAddress" type="text" autocomplete="off">
+            </label>
+            <label class="field">City
+              <input id="fCity" type="text" autocomplete="off">
+            </label>
+            <div class="form-grid-3">
+              <label class="field">State
+                <input id="fStateCode" type="text" autocomplete="off" placeholder="TX">
+              </label>
+              <label class="field">ZIP / ZIP+4
+                <input id="fZipCode" type="text" autocomplete="off" placeholder="78745">
+              </label>
+              <label class="field">Telephone
+                <input id="fPhone" type="text" autocomplete="off" placeholder="(512) 555-0148">
+              </label>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="sticky-col">
+        <section class="card">
+          <div class="card-title">
+            <span>Live Vector Label Preview</span>
+            <span class="badge ok" id="statusBadge">COMPLIANT</span>
+          </div>
+          <div class="sub-label">Select US Prepress Template (Hard &gt;=6.0 pt Statutory Floor)</div>
+          <div class="chip-group" id="templateChips"></div>
+          <div class="svg-stage mt-10" id="svgStage"></div>
+          <ul class="alert-list mt-8" id="auditList"></ul>
+        </section>
+
+        <section class="card">
+          <div class="card-title"><span>Offline Vector &amp; Print Proof Export</span></div>
+          <div class="export-grid">
+            <button type="button" class="btn btn-primary" id="btnExportLetterPdf">US Letter 1:1 Proof PDF</button>
+            <button type="button" class="btn btn-dark" id="btnExportThermalPdf">4"x6" Thermal Roll PDF</button>
+            <button type="button" class="btn" id="btnExportSvg">Download Vector SVG</button>
+            <button type="button" class="btn" id="btnExportPng">Download 300 DPI PNG</button>
+            <button type="button" class="btn" id="btnExportJson">Save JSON Backup</button>
+            <label class="btn file-btn">Restore JSON Backup
+              <input type="file" id="jsonImportInput" accept=".json,application/json">
+            </label>
+          </div>
+          <div class="status-line mt-8" id="exportStatus">Ready for offline vector export. Zero network requests.</div>
+        </section>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer-bar">
+    <div class="footer-disclaimer">Federal FIFRA Section 25(b) exemption under 40 CFR 152.25(f) does NOT exempt a product from state pesticide laws. Approximately 40 U.S. states still require state Department of Agriculture registration, label review, and/or efficacy data before legal sale or distribution. Client-side preflight & vector prepress only — not legal advice.</div>
+    <div>FIFRA25b Local v1.0.0 · 100% Client-Side · 45 Table 1 Actives · 288 Table 2 + 180.950 Inerts · Zero Upload · Zero Watermark · Zero Cookies</div>
+  </footer>
+  <script type="module" src="./js/app-main.mjs?v=1.0.0"></script>
+</body>
+</html>
